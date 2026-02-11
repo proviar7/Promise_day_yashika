@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Promise - Yashika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="aaj_se_teri.mp3" loop></audio>
+
+<section class="section" id="start">
+    <div class="promise-box">
+        <h1>Hi Yashika ❤️</h1>
+        <p>Ek naye safar ki shuruwat karein?</p>
+        <button onclick="startJourney()">Click to Begin</button>
+    </div>
+</section>
+
+<section class="section" id="sec1" style="display:none;">
+    <div class="gif-container">
+        <img src="always_with_you.gif" alt="Always with you" class="promise-gif">
+    </div>
+    <div class="shayari">
+        "Vaada hai tujhse, kabhi tera saath na chhodenge,<br>
+        Chahe duniya badal jaye, hum apna rukh na modenge."
+    </div>
+    <button onclick="scrollToNext('sec2')">Next Promise</button>
+</section>
+
+<section class="section" id="sec2" style="display:none;">
+    <h2>Mere 3 Bade Vaade...</h2>
+    <div class="promise-list">
+        <div class="promise-item">1. Har mushkil mein tumhara haath thaamunga.</div>
+        <div class="promise-item">2. Tumhari khushi meri pehli priority hogi.</div>
+        <div class="promise-item">3. Kabhi tumhara bharosa nahi todunga.</div>
+    </div>
+    <button onclick="scrollToNext('sec3')">One Last Thing...</button>
+</section>
+
+<section class="section" id="sec3" style="display:none;">
+    <div class="gif-container">
+        <img src="i_love_you.gif" alt="I Love You" class="promise-gif">
+    </div>
+    <h1 class="glow-text">Happy Promise Day!</h1>
+    <p class="final-line">"Aaj se teri saari khushiyan meri ho gayi..."</p>
+    <div class="heart-container">❤️</div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
